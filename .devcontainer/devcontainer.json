@@ -1,0 +1,15 @@
+{
+  "name": "Dev Environment",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "anthropic.claude-code",
+        "Google.geminicodeassist",
+        "openai.chatgpt"
+      ]
+    }
+  }
+}
